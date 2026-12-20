@@ -1,23 +1,17 @@
-# Alia Awad – Portfolio
+# Alia Awad — Portfolio
 
-My personal portfolio website, showcasing my journey
-into cloud computing and the projects I've worked on
-along the way.
+My personal portfolio, built with HTML, CSS and JavaScript and published with GitHub Pages.
 
 **Live website:** https://aliaawad.com
 
 ## Projects
 
-- AWS Cloud Resume – My first website, built using HTML and CSS.
-- Somewhere Soon – An interactive travel website with an
-  AWS-connected trip planner.
-- FindIt – A serverless lost and found application built
-  using AWS services.
+- [AWS Cloud Resume](https://aliaawad.github.io/aws-cloud-resume/)
+- [Somewhere Soon](https://aliaawad.github.io/Somewhere-Soon-Travel-Website/)
+- [FindIt | Lost & Found](https://dj91a3gk7mwtg.cloudfront.net/)
 
-## Technologies
+## Built with
 
-- HTML
-- CSS
-- JavaScript
-- AWS
-- GitHub Pages
+HTML, CSS, JavaScript, responsive layouts and GitHub Pages.
+
+Project previews and the selected FindIt architecture diagram are included in this repository. Keep `CNAME` in the repository root with `aliaawad.com` as its contents.
